@@ -1,0 +1,1 @@
+Solve the following Economics problem. Explain step by step the economic concepts, conditions, and computational basis required to derive the correct answer. On the last line, output the final answer in the format "Answer: one of ①–⑤".
